@@ -193,3 +193,6 @@ backend/app/core/local_redis.py
 # Redis persistence snapshots (written by the local Redis container)
 dump.rdb
 *.rdb
+
+.DS_Store
+/creative/
