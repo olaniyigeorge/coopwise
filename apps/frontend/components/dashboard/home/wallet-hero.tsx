@@ -137,7 +137,7 @@ export default function WalletHero({
   statsLoading = false,
 }: WalletHeroProps) {
   const [tab, setTab] = useState<CurrencyTab>('local')
-  const [hidden, setHidden] = useState(false)
+  const [hidden, setHidden] = useState(true)
 
   return (
     <section className="grid grid-cols-1 gap-4 rounded-[24px] bg-surface p-5 shadow-[0_1px_2px_rgba(11,23,18,0.04)] lg:grid-cols-[1.45fr_1fr] lg:p-6">
