@@ -196,3 +196,12 @@ dump.rdb
 
 .DS_Store
 /creative/
+
+# Downloaded launch media stays local
+/docs/launch-resources/**/*.mp4
+/docs/launch-resources/**/*.mov
+/docs/launch-resources/**/*.webm
+/docs/launch-resources/**/*.jpg
+/docs/launch-resources/**/*.jpeg
+/docs/launch-resources/**/*.png
+/docs/launch-resources/**/*.webp
